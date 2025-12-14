@@ -77,3 +77,52 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 
 Microsoft and any contributors reserve all other rights, whether under their respective copyrights, patents,
 or trademarks, whether by implication, estoppel or otherwise.
+# Getting Started
+
+Follow these steps to run this project locally:
+
+1. **Clone the repository:**
+    ```sh
+    git clone <repository-url>
+    cd <project-directory>
+    ```
+
+2. **Install dependencies:**
+    ```sh
+    npm install
+    ```
+    or, if using yarn:
+    ```sh
+    yarn install
+    ```
+
+3. **Configure environment variables:**
+    - Copy `.env.example` to `.env` and update the values as needed.
+
+4. **Run the development server:**
+    ```sh
+    npm start
+    ```
+    or
+    ```sh
+    yarn start
+    ```
+
+5. **Access the application:**
+    - Open your browser and navigate to `http://localhost:3000` (or the port specified in your configuration).
+
+## Additional Scripts
+
+- **Build for production:**
+  ```sh
+  npm run build
+  ```
+- **Run tests:**
+  ```sh
+  npm test
+  ```
+
+## Troubleshooting
+
+- If you encounter issues, ensure all dependencies are installed and environment variables are set correctly.
+- Refer to the project's documentation or open an issue for further assistance.
